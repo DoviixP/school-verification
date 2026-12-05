@@ -80,6 +80,14 @@
   </style>
 </head>
 <body>
+  <a class="floating-call" href="tel:+237675371082" aria-label="Call the school on 675 371 082">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1l-2.2 2.2z"/>
+  </svg>
+  <span class="label">Call the school</span>
+    
+        <a class="brand-link" id="businessLink" href="https://wa.me/237651480062?text=Greetings%20MEGANE%20TECH%2C%20I%20found%20one%20of%20your%20products%20and%20I%20am%20interested.%20Could%20you%20please%20share%20more%20details%3F" target="_blank" rel="noopener noreferrer">Contact MéganeTech</a>
+</a>
   <div class="topbar">
     <span>ANGLO SAXON COMPREHENSIVE COLLEGE (ASCCOL)</span>
     <span>Yaoundé · Ngousso, Cameroon</span>
@@ -203,7 +211,7 @@
         <h2>MéganeTech CM</h2>
         <p><strong>Powering smarter schools.</strong> Digital tools for school administration, student identity cards, verification and smarter school workflows.</p>
         <p>This student verification page is designed to connect school identity records with practical digital school services.</p>
-        <a class="brand-link" id="businessLink" href="https://github.com/" target="_blank" rel="noopener noreferrer">Explore MéganeTech</a>
+        <a class="brand-link" id="businessLink" href="https://wa.me/237651480062?text=Greetings%20MEGANE%20TECH%2C%20I%20found%20one%20of%20your%20products%20and%20I%20am%20interested.%20Could%20you%20please%20share%20more%20details%3F" target="_blank" rel="noopener noreferrer">Contact MéganeTech</a>
         <p class="small">Replace the temporary business link below with the official MéganeTech website or contact page before publishing.</p>
       </div>
     </section>
@@ -216,6 +224,41 @@
   </footer>
 
 <script>
+  .floating-call {
+  position: fixed;
+  right: 18px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 18px;
+  background: var(--bright);
+  color: #fff;
+  font-weight: 800;
+  font-size: .95rem;
+  text-decoration: none;
+  border-radius: 999px;
+  box-shadow: 0 10px 28px rgba(16, 44, 104, .35);
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.floating-call:hover,
+.floating-call:focus-visible {
+  background: var(--blue);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(16, 44, 104, .45);
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+.floating-call svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+@media (max-width: 480px) {
+  .floating-call .label { display: none; }
+  .floating-call { padding: 15px; }
+}
   // Replace these with the deployed registry endpoint and official business URL.
   const REGISTRY_API_URL =
     'https://script.google.com/macros/s/AKfycbz46MV36JWQuJy6Ypo1VVGFw1CDz4AHQi7gskF5JDY8L1a6sfOcAiJvnaGveqj2Uy-b/exec';
